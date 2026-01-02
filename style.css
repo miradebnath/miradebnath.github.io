@@ -1,0 +1,33 @@
+*{
+	margin:0px;
+	padding:0px;
+	font-familly:font-family: Tahoma, Verdana, sans-serif;
+}
+
+body{
+margin:80px 1.0;
+padding:80px;
+width:200px;
+background:powderblue;
+}
+
+img{
+margin:5px;
+padding:20px;
+width:150px;
+hight:150px;
+}
+
+.name{
+margin:10px;
+padding:80px auto;
+color:green;
+text-align:left;
+width:500px
+display:flex;
+}
+
+.skill{
+margin:5px;
+padding:10px;
+}
